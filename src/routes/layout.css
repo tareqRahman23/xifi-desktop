@@ -1,0 +1,97 @@
+@import 'tailwindcss';
+@config '../../tailwind.config.js';
+
+:root {
+	--k-theme-color: #d83f9b;
+}
+
+::-webkit-scrollbar {
+	width: 9px;
+	height: 9px;
+}
+::-webkit-scrollbar-thumb {
+	background: #c9ccdd;
+	border-radius: 9px;
+	border: 2px solid transparent;
+	background-clip: padding-box;
+}
+::-webkit-scrollbar-thumb:hover {
+	background: #aab0c8;
+	background-clip: padding-box;
+}
+input[type='range'] {
+	-webkit-appearance: none;
+	appearance: none;
+	height: 5px;
+	border-radius: 99px;
+	background: #e6e7f2;
+	outline: none;
+}
+input[type='range']::-webkit-slider-thumb {
+	-webkit-appearance: none;
+	appearance: none;
+	width: 16px;
+	height: 16px;
+	border-radius: 50%;
+	background: #fff;
+	border: 3px solid #d83f9b;
+	cursor: pointer;
+	box-shadow: 0 1px 4px rgba(16, 18, 57, 0.2);
+}
+
+@keyframes wave {
+	0%,
+	100% {
+		transform: scaleY(0.28);
+	}
+	50% {
+		transform: scaleY(1);
+	}
+}
+@keyframes feedin {
+	from {
+		opacity: 0;
+		transform: translateY(-7px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+@keyframes msgin {
+	from {
+		opacity: 0;
+		transform: translateY(8px);
+	}
+	to {
+		opacity: 1;
+		transform: none;
+	}
+}
+@keyframes livepulse {
+	0% {
+		box-shadow: 0 0 0 0 rgba(23, 178, 106, 0.45);
+	}
+	70% {
+		box-shadow: 0 0 0 7px rgba(23, 178, 106, 0);
+	}
+	100% {
+		box-shadow: 0 0 0 0 rgba(23, 178, 106, 0);
+	}
+}
+@keyframes spin {
+	to {
+		transform: rotate(360deg);
+	}
+}
+
+html,
+body {
+	height: 100%;
+	margin: 0;
+	overflow: hidden;
+	color: #101239;
+	/* macOS vibrant wallpaper to show off glass effects */
+	background: url('https://images.unsplash.com/photo-1620641788421-7a1c342ea42e?auto=format&fit=crop&q=80&w=2000')
+		center center / cover no-repeat;
+}
